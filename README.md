@@ -1,78 +1,78 @@
-# Linear Regression Demonstration using Python
+# Linear Regression using Python
 
-## 📌 About the Project
+## 📌 Overview
 
-This project demonstrates the working of **Linear Regression** using Python and Streamlit.
+This project demonstrates the implementation of the **Linear Regression Algorithm** using Python and Streamlit.
 
-It uses a sample dataset containing years of work experience and corresponding salaries to calculate the slope and intercept of the regression line. Based on these calculated values, the program predicts the expected salary for a user-entered number of years of experience.
+The program takes a predefined dataset containing years of experience and corresponding salaries, calculates the slope and intercept using the Linear Regression formula, and predicts the expected salary based on the user's input.
 
-The project focuses on understanding the mathematical implementation of Linear Regression rather than relying on pre-built machine learning libraries.
+It uses the calculated regression equation to estimate salary for a given number of years of experience.
 
 ## 🚀 Features
 
-- Displays a sample dataset of years of experience and salaries.
-- Calculates the slope and intercept using the Least Squares Method.
-- Implements the Linear Regression equation.
-- Accepts user input for years of experience.
-- Predicts the expected salary based on the input.
-- Provides an interactive interface using Streamlit.
-- Displays the prediction with a typewriter-style effect.
-
-## 🧮 Mathematical Approach
-
-The program uses the Linear Regression equation:
-
-**y = a + bx**
-
-Where:
-
-- `y` = Predicted salary
-- `x` = Years of experience
-- `a` = Y-intercept
-- `b` = Slope of the regression line
-
-The slope is calculated using:
-b=[n*sum(XY)-sum(X)*sum(Y)]/[n*sum(x^2)-(sum(x))^2]
-
-The intercept is calculated using:
-a=sum(Y)-b*sum(X)/n
-
-After calculating the slope and intercept, the program applies the regression equation to predict the expected salary.
-
-## 📂 Dataset
-
-The program uses the following sample dataset:
-
-| Years of Experience | Salary |
-|---|---:|
-| 1 | 35,000 |
-| 2 | 42,000 |
-| 3 | 51,000 |
-| 4 | 58,000 |
-| 5 | 65,000 |
+- Displays a predefined dataset of years of experience and salaries.
+- Calculates the square of independent and dependent variables.
+- Calculates the product of independent and dependent variables.
+- Computes the slope and intercept of the regression line.
+- Takes years of experience as user input.
+- Predicts the expected salary using the Linear Regression equation.
+- Uses Streamlit to display the prediction interactively.
 
 ## 🛠️ Technologies Used
 
 - **Python** – Core programming language.
-- **Streamlit** – Interactive web application interface.
+- **Streamlit** – Interactive user interface.
+- **Time Module** – Adds a typewriter-style output effect.
 
+## ⚙️ Algorithm Workflow
 
+1. Define a dataset containing years of experience and corresponding salaries.
+2. Separate the independent variable (X) and dependent variable (Y).
+3. Calculate the squares of X and Y.
+4. Calculate the product of X and Y.
+5. Calculate the slope (b) using the Linear Regression formula.
+6. Calculate the intercept (a).
+7. Take years of experience as user input.
+8. Apply the Linear Regression equation to predict the expected salary.
+9. Display the predicted salary.
+
+## 📐 Linear Regression Formula
+
+The Linear Regression equation is:
+
+**Y = a + bX**
+
+Where:
+
+- **Y** = Predicted salary.
+- **X** = Years of experience.
+- **a** = Intercept.
+- **b** = Slope of the regression line.
+
+The slope is calculated using:
+
+**b = [nΣXY − ΣXΣY] / [nΣX² − (ΣX)²]**
+
+The intercept is calculated using:
+
+**a = (ΣY − bΣX) / n**
 
 ## 🎯 Learning Outcomes
 
 Through this project, I explored:
 
-- Mathematical implementation of Linear Regression.
-- Calculation of slope and intercept.
-- Application of the Least Squares Method.
-- Working with Python lists and list comprehensions.
-- Using Streamlit to build interactive applications.
-- Implementing basic salary prediction using a regression equation.
+- Implementation of Linear Regression using Python.
+- Working with lists and list comprehensions.
+- Using the `zip()` function to process multiple lists.
+- Calculating slope and intercept mathematically.
+- Understanding the relationship between independent and dependent variables.
+- Implementing a prediction system using the Linear Regression equation.
+- Taking user input and displaying dynamic results using Streamlit.
 
-## ⚠️ Note
+## 👨‍💻 Author
 
-This project uses a small, predefined sample dataset for educational and demonstration purposes. The predictions are illustrative and should not be considered actual salary estimates.
+**Mohd Ali**
+
+B.Tech Computer Science and Engineering Student
 
 ---
-
-**Developed as part of my journey towards learning Python and Machine Learning.** 🚀
